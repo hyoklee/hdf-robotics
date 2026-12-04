@@ -28,6 +28,10 @@ HDF-Robotics Information Center
 * [RLWRLD](https://www.rlwrld.ai/)
 * [SKILD AI](https://www.skild.ai/)
 
+## Model
+
+* [Alpamayo 2 Edge](https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics)
+
 ## Project
 
 * [ASAP](https://github.com/LeCAR-Lab/ASAP)
